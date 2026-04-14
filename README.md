@@ -36,6 +36,20 @@ cd frontend
 npm install
 npm run dev
 
+## 📸 Screenshots
+
+### Dashboard: check out the image on screenshot folder
+
+![Dashboard](screenshots/dashboard.png)
+
+### API Running
+
+![API Root](screenshots/api-root.png)
+
+### Alerts Data
+
+![Alerts API](screenshots/alerts-api.png)
+
 ## Author
 
 Adaika Obub
